@@ -1,0 +1,23 @@
+Script started on 2026-12-15 19:48:03+00:00 [TERM="xterm" TTY="/dev/pts/1" COLUMNS="120" LINES="30"]
+$ 
+$ python3 serial.py --samples 1000000 --seed 42
+samples: 1000000
+ranks: 1
+pi estimate: 3.1405920000 (absolute error 0.0010006536)
+integral estimate: 0.7466120000 (absolute error 0.0002121328)
+elapsed seconds: 0.200570
+$ python3 debugging_demo.py
+buggy allocation: [3, 3, 3] (total=9)
+fixed allocation: [4, 3, 3] (total=10)
+expected total: 10
+$ mpirun --hostfile ../hostfile -n 6 python3 distributed.py --samples 1000000 --seed 42
+samples: 1000000
+ranks: 6
+pi estimate: 3.1399200000 (absolute error 0.0016726536)
+integral estimate: 0.7467020000 (absolute error 0.0001221328)
+elapsed seconds: 0.089250
+$ Ø« exit
+sh: 5: Øexit: not found
+$ exit
+
+Script done on 2026-12-15 19:52:36+00:00 [COMMAND_EXIT_CODE="127"]

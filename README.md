@@ -92,3 +92,11 @@ The serial and parallel estimates are Monte Carlo approximations, so they will n
 ## Team preparation
 
 Every team member should be ready to explain the sampling method, work split, reduction, accuracy, timing method, and the reason parallel overhead matters. Rehearse the same demo flow so any member can answer questions about any file.
+
+## Presentation files
+
+- `Slides.pdf`: five-slide discussion deck using the team's recorded cluster results.
+- `demo-video-script.md`: short narration and recording checklist for a real screen recording.
+- Demo video: [Watch the SCx61 cluster demo](https://drive.google.com/file/d/1tppgNTkYbKWLT9HQiM3VUScSrSPSiSQx/view?usp=sharing)
+- `results/demo-results.md`: readable summary of the recorded serial, MPI, and debugging outputs.
+- `results/demo.log`: raw terminal session transcript from the cluster. The transcript ends with an `exit` typo after the successful runs; the recorded program outputs above it completed.
